@@ -12,6 +12,15 @@
         <p>{{ session('status') }}</p>
     @endif
 
+    {{-- Muestra el error de destroy() (categoría con productos) --}}
+    @if ($errors->any())
+        <div role="alert" style="border:1px solid #c00; color:#c00; padding:8px; margin-bottom:12px;">
+            @foreach ($errors->all() as $error)
+                <p style="margin:0;">{{ $error }}</p>
+            @endforeach
+        </div>
+    @endif
+
     {{-- Política en la vista: el botón solo aparece si el usuario puede crear --}}
     @can('create', \App\Models\Category::class)
         <p><a href="{{ route('categories.create') }}">Nueva categoría</a></p>
