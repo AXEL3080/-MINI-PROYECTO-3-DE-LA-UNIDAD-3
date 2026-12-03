@@ -67,47 +67,6 @@
     <g>
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="0.5s" repeatCount="indefinite"/>
 
-      <!-- Cabeza -->
-      <rect x="0" y="0" width="24" height="24" fill="#F1C27D"/>
-      <rect x="0" y="0" width="24" height="7" fill="#4A2F1B"/>
-      <rect x="0" y="7" width="3" height="5" fill="#4A2F1B"/>
-      <rect x="21" y="7" width="3" height="5" fill="#4A2F1B"/>
-      <rect x="5" y="10" width="5" height="5" fill="#FFFFFF"/>
-      <rect x="14" y="10" width="5" height="5" fill="#FFFFFF"/>
-      <rect x="7" y="12" width="2" height="3" fill="#2B4C9B"/>
-      <rect x="16" y="12" width="2" height="3" fill="#2B4C9B"/>
-      <rect x="9" y="18" width="6" height="2" fill="#8A4B3A"/>
-
-      <!-- Torso -->
-      <rect x="0" y="24" width="24" height="36" fill="#35B6C9"/>
-
-      <!-- Brazos -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-25 -3 26;25 -3 26;-25 -3 26" dur="1s" repeatCount="indefinite"/>
-        <rect x="-6" y="24" width="6" height="30" fill="#35B6C9"/>
-        <rect x="-6" y="54" width="6" height="6" fill="#F1C27D"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="25 27 26;-25 27 26;25 27 26" dur="1s" repeatCount="indefinite"/>
-        <rect x="24" y="24" width="6" height="30" fill="#35B6C9"/>
-        <rect x="24" y="54" width="6" height="6" fill="#F1C27D"/>
-      </g>
-
-      <!-- Piernas -->
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="-25 6 60;25 6 60;-25 6 60" dur="1s" repeatCount="indefinite"/>
-        <rect x="0" y="60" width="12" height="36" fill="#3B3FA0"/>
-        <rect x="0" y="90" width="12" height="6" fill="#2A2A2A"/>
-      </g>
-      <g>
-        <animateTransform attributeName="transform" type="rotate" values="25 18 60;-25 18 60;25 18 60" dur="1s" repeatCount="indefinite"/>
-        <rect x="12" y="60" width="12" height="36" fill="#3B3FA0"/>
-        <rect x="12" y="90" width="12" height="6" fill="#2A2A2A"/>
-      </g>
-    </g>
-  </g>
-</svg>
-
 
 <p align="center"> <img src="docs/minecraft-banner.svg" alt="Banner estilo Minecraft: E-commerce + 2FA" width="100%" /> </p> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3500&pause=800&color=7C3AED&background=00000000&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Tienda+en+l%C3%ADnea+con+Laravel+12;Login+con+c%C3%B3digo+2FA+de+5+minutos;Roles%2C+policies+y+dashboard;Hecho+para+aprender+de+verdad" alt="Texto animado" /> </a> </p> <p align="center"> <img src="https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Estado-En%20desarrollo-7C3AED?style=for-the-badge" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,composer,git,github,vscode" alt="Tecnologías" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=AXEL3080&label=Visitas%20al%20repo&color=7C3AED&style=for-the-badge" alt="Contador de visitas" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=header" alt="" width="100%" /> </p>
 Sobre el proyecto
