@@ -6,5 +6,5 @@
     <li>Total: ${{ number_format($sale->total, 2) }}</li>
     <li>Comprador: {{ $sale->buyer->name }}</li>
     <li>Correo del comprador: {{ $sale->buyer->email }}</li>
-    <li>Fecha de validación: {{ $sale->validated_at->format('d/m/Y H:i') }}</li>
+    <li>Fecha de validación: {{ $sale->validated_at?->format('d/m/Y H:i') }}</li>
 </ul>
