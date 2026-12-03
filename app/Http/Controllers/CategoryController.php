@@ -54,6 +54,11 @@ class CategoryController extends Controller
     {
         $this->authorize('delete', $category);
 
+        if ($category->products()->exists()) {
+            return redirect()->route('categories.index')
+                ->withErrors(['categoria' => 'No puedes eliminar una categoría que tiene productos.']);
+        }
+
         $category->delete();
 
         return redirect()->route('categories.index')->with('status', 'Categoría eliminada.');
