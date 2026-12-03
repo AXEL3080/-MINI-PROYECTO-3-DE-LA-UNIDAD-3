@@ -7,6 +7,8 @@ use Illuminate\Contracts\View\View;
 use App\Http\Requests\BuySaleRequest;
 use App\Models\Product;
 use Illuminate\Http\RedirectResponse;
+use Illuminate\Support\Facades\DB;
+use Illuminate\Validation\ValidationException;
 
 class SaleController extends Controller
 {
@@ -27,25 +29,36 @@ class SaleController extends Controller
 
         return view('sales.index', ['sales' => $ventas]);
     }
-    
+
     // Comprar: el cliente compra un producto de otro cliente
-public function store(BuySaleRequest $request, Product $product): RedirectResponse
-{
-    $this->authorize('buy', $product);
+    public function store(BuySaleRequest $request, Product $product): RedirectResponse
+    {
+        $this->authorize('buy', $product);
 
-    $cantidad = $request->integer('quantity');
+        $cantidad = $request->integer('quantity');
 
-    Sale::create([
-        'product_id' => $product->id,
-        'buyer_id' => $request->user()->id,
-        'quantity' => $cantidad,
-        'total' => $product->price * $cantidad,
-        'status' => Sale::STATUS_PENDING,
-    ]);
+        DB::transaction(function () use ($request, $product, $cantidad) {
+            // Bloquea la fila para que dos compras simultáneas no lean el mismo stock
+            $producto = Product::lockForUpdate()->findOrFail($product->id);
 
-    $product->decrement('stock', $cantidad);
+            if ($cantidad > $producto->stock) {
+                throw ValidationException::withMessages([
+                    'quantity' => "Solo quedan {$producto->stock} unidades disponibles.",
+                ]);
+            }
 
-    return redirect()->route('sales.index')
-        ->with('status', 'Compra registrada. Sube tu comprobante para que el gerente la valide.');
-}
+            Sale::create([
+                'product_id' => $producto->id,
+                'buyer_id' => $request->user()->id,
+                'quantity' => $cantidad,
+                'total' => $producto->price * $cantidad,
+                'status' => Sale::STATUS_PENDING,
+            ]);
+
+            $producto->decrement('stock', $cantidad);
+        });
+
+        return redirect()->route('sales.index')
+            ->with('status', 'Compra registrada. Sube tu comprobante para que el gerente la valide.');
+    }
 }
