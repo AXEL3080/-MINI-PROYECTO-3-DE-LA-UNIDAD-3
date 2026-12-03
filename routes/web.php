@@ -15,12 +15,17 @@ Route::get('/', function () {
 })->middleware('auth');
 
 // Login y 2FA: solo para usuarios SIN sesión
+// throttle limita los intentos para evitar fuerza bruta sobre el código de 6 dígitos
 Route::middleware('guest')->group(function () {
     Route::get('/login', [LoginController::class, 'create'])->name('login');
-    Route::post('/login', [LoginController::class, 'store']);
+    Route::post('/login', [LoginController::class, 'store'])->middleware('throttle:5,1');
     Route::get('/two-factor', [LoginController::class, 'showCode'])->name('two-factor.show');
-    Route::post('/two-factor', [LoginController::class, 'verify'])->name('two-factor.verify');
-    Route::post('/two-factor/resend', [LoginController::class, 'resend'])->name('two-factor.resend');
+    Route::post('/two-factor', [LoginController::class, 'verify'])
+        ->middleware('throttle:5,1')
+        ->name('two-factor.verify');
+    Route::post('/two-factor/resend', [LoginController::class, 'resend'])
+        ->middleware('throttle:3,1')
+        ->name('two-factor.resend');
 });
 
 // Todo lo demás: solo para usuarios con sesión
