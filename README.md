@@ -185,6 +185,12 @@ resources/views/         Vistas Blade
 routes/web.php           Rutas
 </details>
 <p align="center"> <img src="https://img.shields.io/badge/-EQUIPO-7C3AED?style=for-the-badge" alt="Equipo" /> </p>
-Integrante	Rol
-SERGIO AARON DORANTES MARTINEZ, AXEL GERARDO RAMOS, ELTON BRAULIO TOLEDO CUETO, CARLOS ALBERTO OZUNA PEREZ.
+
+
+INTEGRANTES
+
+- SERGIO AARON DORANTES MARTINEZ
+- AXEL GERARDO RAMOS
+- ELTON BRAULIO TOLEDO CUETO
+- CARLOS ALBERTO OZUNA PEREZ
 <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=20,11,6&height=140&section=footer" alt="Pie de página" /> </p> <p align="center"><i>Hecho con Laravel, café y ganas de aprender.</i></p>
