@@ -31,9 +31,16 @@ class SalePolicy
     {
         return $user->isManager() && $sale->status === Sale::STATUS_PENDING;
     }
+
     // Ver todas las ventas: solo el gerente
     public function viewAll(User $user): bool
     {
-    return $user->isManager();
+        return $user->isManager();
+    }
+
+    // Subir comprobantes: misma regla que ver la venta, con permiso propio
+    public function uploadReceipt(User $user, Sale $sale): bool
+    {
+        return $this->view($user, $sale);
     }
 }

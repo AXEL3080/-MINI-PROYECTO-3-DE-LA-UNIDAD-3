@@ -28,7 +28,7 @@ class SaleTicketController extends Controller
     // Subir el comprobante al disco privado
     public function store(StoreReceiptRequest $request, Sale $sale): RedirectResponse
     {
-        $this->authorize('view', $sale);
+        $this->authorize('uploadReceipt', $sale);
 
         $path = $this->files->storeReceipt($sale, $request->file('receipt'));
         $sale->update(['receipt_path' => $path]);
