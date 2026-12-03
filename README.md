@@ -34,9 +34,7 @@
     </g>
   </g>
 
-  <!-- Título -->
-  <text x="450" y="98" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-weight="bold" font-size="46" fill="#FFFFFF" stroke="#2B2B2B" stroke-width="8" paint-order="stroke">E-COMMERCE + 2FA</text>
-  <text x="450" y="128" text-anchor="middle" font-family="'Courier New', Courier, monospace" font-weight="bold" font-size="16" fill="#FFF3B0" stroke="#2B2B2B" stroke-width="4" paint-order="stroke">MINI PROYECTO 3 · LARAVEL 12</text>
+  
 
   <!-- Corazones de vida (HUD) -->
   <g transform="translate(16,16) scale(3)" fill="#E02424">
@@ -68,23 +66,15 @@
       <animateTransform attributeName="transform" type="translate" values="0 0;0 -3;0 0" dur="0.5s" repeatCount="indefinite"/>
 
 
-<p align="center"> <img src="docs/minecraft-banner.svg" alt="Banner estilo Minecraft: E-commerce + 2FA" width="100%" /> </p> <p align="center"> <a href="https://git.io/typing-svg"> <img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&duration=3500&pause=800&color=7C3AED&background=00000000&center=true&vCenter=true&multiline=true&width=900&height=90&lines=Tienda+en+l%C3%ADnea+con+Laravel+12;Login+con+c%C3%B3digo+2FA+de+5+minutos;Roles%2C+policies+y+dashboard;Hecho+para+aprender+de+verdad" alt="Texto animado" /> </a> </p> <p align="center"> <img src="https://img.shields.io/badge/PHP-8.2-777BB4?style=for-the-badge&logo=php&logoColor=white" /> <img src="https://img.shields.io/badge/Laravel-12-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" /> <img src="https://img.shields.io/badge/Blade-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" /> <img src="https://img.shields.io/badge/Estado-En%20desarrollo-7C3AED?style=for-the-badge" /> </p> <p align="center"> <img src="https://skillicons.dev/icons?i=php,laravel,sqlite,composer,git,github,vscode" alt="Tecnologías" /> </p> <p align="center"> <img src="https://komarev.com/ghpvc/?username=AXEL3080&label=Visitas%20al%20repo&color=7C3AED&style=for-the-badge" alt="Contador de visitas" /> </p> <p align="center"> <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=110&section=header" alt="" width="100%" /> </p>
-Sobre el proyecto
+
+
 
 Este es mi Mini Proyecto 3 de la Unidad 3 de Programación Web Avanzada. Es una tienda en línea hecha con Laravel 12. Los usuarios se registran, entran con verificación en dos pasos (2FA) y compran o venden según su rol.
 
 Con este proyecto practiqué los temas de la unidad en una sola aplicación:
 
-Tema	Lo que hice
-Autenticación 2FA	Código de 6 dígitos que caduca en 5 minutos, guardado con Hash::make
-Policies	Permisos por rol para usuarios, productos, categorías y ventas
-Archivos	Disco público para imágenes y disco privado para comprobantes
-Correos	Aviso de venta validada al vendedor y al comprador, guardado en el log
-Dashboard	Totales y consultas con relaciones Eloquent (belongsTo, hasMany, belongsToMany, hasManyThrough)
-Seeders	Datos de prueba para probar todo sin registrar usuarios a mano
-Bitácoras	Cada intento de login queda en laravel.log
-CRUDs y validaciones	Productos, categorías y usuarios con FormRequest y mensajes en español
-Cómo funciona el login 2FA
+<table> <tr> <td width="50%"> <h4>Autenticación 2FA</h4> Código de 6 dígitos que caduca en 5 minutos, guardado con <code>Hash::make</code>. </td> <td width="50%"> <h4>Policies</h4> Permisos por rol para usuarios, productos, categorías y ventas. </td> </tr> <tr> <td> <h4>Archivos</h4> Disco público para imágenes y disco privado para comprobantes. </td> <td> <h4>Correos</h4> Aviso de venta validada al vendedor y al comprador, guardado en el log. </td> </tr> <tr> <td> <h4>Dashboard</h4> Totales y consultas con <code>belongsTo</code>, <code>hasMany</code>, <code>belongsToMany</code> y <code>hasManyThrough</code>. </td> <td> <h4>Seeders</h4> Datos de prueba para probar todo sin registrar usuarios a mano. </td> </tr> <tr> <td> <h4>Bitácoras</h4> Cada intento de login queda en <code>laravel.log</code>. </td> <td> <h4>CRUDs y validaciones</h4> Productos, categorías y usuarios con <code>FormRequest</code> y mensajes en español. </td> </tr> </table>
+<p align="center"> <img src="https://img.shields.io/badge/-LOGIN%20CON%202FA-FF2D20?style=for-the-badge" alt="Login con 2FA" /> </p>
 Correo (log)
 LoginController
 Correo (log)
@@ -98,17 +88,18 @@ Código
 Compara y borra el código
 Auth::login, sesión iniciada
 Usuario
-Roles y permisos
+<p align="center"> <img src="https://img.shields.io/badge/-ROLES%20Y%20PERMISOS-3B3FA0?style=for-the-badge" alt="Roles y permisos" /> </p>
 Acción	Administrador	Gerente	Cliente
 Ver Dashboard	Sí	No	No
 Gestionar usuarios	Sí	Solo clientes	No
 Crear productos y categorías	No	No	Sí
 Validar ventas	No	Sí	No
 Comprar y ver sus compras	Sí	Sí	Sí
-Instalación
+<p align="center"> <img src="https://img.shields.io/badge/-INSTALACI%C3%93N-35B6C9?style=for-the-badge" alt="Instalación" /> </p>
 
 Necesitas PHP 8.2+, Composer y Git.
 
+<details> <summary><b>Ver los pasos de instalación</b></summary> <br>
 bash
 git clone https://github.com/AXEL3080/-MINI-PROYECTO-3-DE-LA-UNIDAD-3.git
 cd -MINI-PROYECTO-3-DE-LA-UNIDAD-3
@@ -122,33 +113,39 @@ php artisan migrate:fresh --seed
 php artisan storage:link
 php artisan serve
 
-Abre http://127.0.0.1:8000.
+Abre http://127.0.0.1:8000 en tu navegador.
 
 En Windows (PowerShell) usa copy .env.example .env en lugar de cp.
 
-Usuarios de prueba
+</details>
+<p align="center"> <img src="https://img.shields.io/badge/-USUARIOS%20DE%20PRUEBA-FFB020?style=for-the-badge" alt="Usuarios de prueba" /> </p>
 Rol	Correo	Contraseña
 Administrador	admin@ecommerce.test	nimda
 Gerente	gerente1@ecommerce.test	password
 Vendedor	vendedor1@ecommerce.test a vendedor6@ecommerce.test	password
 Comprador	comprador1@ecommerce.test a comprador10@ecommerce.test	password
 
-Como el correo está en modo log, el código 2FA aparece en storage/logs/laravel.log:
+El correo está en modo log, así que el código 2FA aparece en storage/logs/laravel.log:
 
 powershell
 Select-String -Path storage\logs\laravel.log -Pattern "Tu código"
-Cómo colaborar
+<p align="center"> <img src="https://img.shields.io/badge/-C%C3%93MO%20COLABORAR-FF6B9D?style=for-the-badge" alt="Cómo colaborar" /> </p>
 
-Si quieres aportar, sigue estos pasos para no pisarnos el trabajo.
+Si quieres aportar, sigue este flujo para no pisarnos el trabajo. Nunca se trabaja directo en main.
 
-1. Actualiza main
-
+main
+fix/vista-correo-fecha
+feat/filtro-productos
+main estable
+fix: fecha en correo
+PR aprobado
+feat: filtro
+PR aprobado 2
+<details> <summary><b>1. Actualizar main</b></summary> <br>
 bash
 git checkout main
 git pull origin main
-
-2. Crea una rama con el formato tipo/descripcion-corta
-
+</details> <details> <summary><b>2. Crear una rama con el formato <code>tipo/descripcion-corta</code></b></summary> <br>
 bash
 git checkout -b fix/vista-correo-fecha
 Prefijo	Para qué sirve	Ejemplo
@@ -157,26 +154,24 @@ fix/	Corregir un error	fix/categoria-con-productos
 refactor/	Mejorar código sin cambiar qué hace	refactor/permiso-subir-comprobante
 docs/	Documentación	docs/readme-instalacion
 test/	Pruebas	test/login-2fa
-
-3. Haz commits chicos y con mensaje claro
-
+</details> <details> <summary><b>3. Hacer commits chicos y con mensaje claro</b></summary> <br>
 bash
 git add .
 git commit -m "fix(emails): evita error si la venta no tiene fecha de validación"
-
-4. Sube tu rama
-
+</details> <details> <summary><b>4. Subir tu rama</b></summary> <br>
 bash
 git push -u origin fix/vista-correo-fecha
+</details> <details> <summary><b>5. Abrir un Pull Request</b></summary> <br>
 
-5. Abre un Pull Request en GitHub con el botón Compare & pull request. Explica qué cambiaste, por qué, y cómo probarlo (qué página abrir y con qué usuario). Espera la revisión de alguien del equipo antes de mezclar.
+En GitHub usa el botón Compare & pull request. Explica qué cambiaste, por qué, y cómo probarlo (qué página abrir y con qué usuario). Espera la revisión de alguien del equipo antes de mezclar.
 
+</details>
 Checklist antes de pedir revisión
 [ ] php artisan test pasa
 [ ] No subí el .env ni contraseñas
 [ ] Probé el cambio en el navegador
 [ ] El código sigue el estilo del proyecto
-Estructura
+<p align="center"> <img src="https://img.shields.io/badge/-ESTRUCTURA-4E8A2E?style=for-the-badge" alt="Estructura" /> </p> <details> <summary><b>Ver la estructura del proyecto</b></summary> <br>
 app/
 ├── Http/
 │   ├── Controllers/     Login, productos, ventas, usuarios
@@ -188,7 +183,8 @@ app/
 database/seeders/        Datos de prueba
 resources/views/         Vistas Blade
 routes/web.php           Rutas
-Equipo
+</details>
+<p align="center"> <img src="https://img.shields.io/badge/-EQUIPO-7C3AED?style=for-the-badge" alt="Equipo" /> </p>
 Integrante	Rol
 AXEL3080	Desarrollo y documentación
 (agregar integrantes)	(agregar rol)
